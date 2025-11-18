@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Devanshi 👋
 
-<!--
-**DevanshiArora1/DevanshiArora1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Full Stack Developer | C++ (DSA) | ML Beginner
 
-Here are some ideas to get you started:
+I'm a B.Tech CSE (AI & ML) student passionate about building real-world web applications and solving problems through clean, structured code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 What I’m Working On
+- **LearnLink** - Collaborative learning platform (MERN)
+- **AlertMate** - Map-based issue reporting app
+- **MedQueryAI** - ML-powered symptom query assistant
+
+### 🔧 Tech Stack
+- **Languages:** C++, JavaScript, Python, Java  
+- **Web:** React.js, Node.js, Express.js, MongoDB  
+- **Tools:** Git, GitHub, Postman, JWT  
+
+### 📈 Problem Solving
+- 250+ LeetCode problems solved  
+- Strong DSA foundation using C++
+
+### 🌱 Currently Learning
+- ML fundamentals  
+- Full-stack architecture patterns  
+
+### 📫 Reach Me At
+**LinkedIn:** linkedin.com/in/devanshiarora19
