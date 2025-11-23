@@ -23,4 +23,4 @@ I'm a B.Tech CSE (AI & ML) student passionate about building real-world web appl
 - Full-stack architecture patterns  
 
 ### 📫 Reach Me At
-**LinkedIn:** linkedin.com/in/devanshiarora19
+**LinkedIn:** [linkedin.com/in/devanshiarora19](https://www.linkedin.com/in/devanshiarora19/)
